@@ -5,7 +5,9 @@ import "react-circular-progressbar/dist/styles.css";
 import Confetti from "react-confetti";
 import { useWindowSize } from "react-use";
 
-const API_KEY = "AIzaSyDHqsLbHYYxm9-pJCEa46Rim7BVAsTXVqE";
+const API_KEY = import.meta.env.VITE_GEMINI_API_KEY
+
+console.log(API_KEY);
 
 const HealthScore = () => {
   const [score, setScore] = useState(null);
@@ -79,7 +81,7 @@ const getHealthAdviceFromAI = async (score) => {
     return ["⚠ API Key is missing. Please update it."];
   }
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1/models/gemini-1.5-pro:generateContent?key=${API_KEY}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
   const prompt = {
     contents: [
       {

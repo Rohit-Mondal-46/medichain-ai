@@ -1,9 +1,12 @@
 const express = require("express");
-const chatbotController = require("../controllers/chatbotController");
+const { chatbotQuery, healthCheck } = require("../controllers/chatbotController");
 
 const router = express.Router();
 
-// ✅ Updated for Hugging Face API
+// Health check endpoint
+router.get("/health", healthCheck);
+
+// Chatbot query endpoint - FIXED
 router.post("/query", async (req, res) => {
     const { message, persona } = req.body;
     console.log("📝 Received chat request:", { message, persona });
@@ -14,14 +17,13 @@ router.post("/query", async (req, res) => {
     }
 
     try {
-        const result = await chatbotController.chatbotQuery(req, res);
-        console.log("✅ Chat response sent successfully");
-        return result;
+        // ✅ Simply call the controller - it will handle the response
+        await chatbotQuery(req, res);
     } catch (error) {
         console.error("❌ Error in chat route:", error);
         return res.status(500).json({ 
             success: false, 
-            error: "Internal server error",
+            error: "Internal server error in route",
             details: error.message 
         });
     }

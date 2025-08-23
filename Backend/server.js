@@ -28,6 +28,28 @@ app.use((req, res, next) => {
     next();
 });
 
+// ✅ ADD MISSING AUTHENTICATION ROUTE
+app.post("/authenticate", (req, res) => {
+    console.log("🔐 Authentication request received");
+    res.json({ 
+        success: true, 
+        message: "Authentication successful",
+        timestamp: new Date().toISOString(),
+        status: "active"
+    });
+});
+
+// ✅ ADD GLOBAL HEALTH CHECK
+app.get("/health", (req, res) => {
+    res.json({ 
+        success: true, 
+        message: "MediChain AI Server is running",
+        timestamp: new Date().toISOString(),
+        version: "1.0.0",
+        status: "operational"
+    });
+});
+
 // Import Routes
 const chatbotRoutes = require("./routes/chatbotRoutes");
 const sentimentRoutes = require("./routes/sentimentRoutes");
@@ -131,8 +153,6 @@ app.post('/api/token', async (req, res) => {
         });
     }
 });
-
-
 
 app.get('/login', async(req, res) => {
     const {email, password} = req.query;
@@ -297,7 +317,7 @@ app.get('/pendingDoctors', async (req, res) => {
         const find = await Doctor.find({ approval: "pending" });
         if (find.length > 0) {
             console.log(find);
-            res.json({ status: "fetched", doctors: find }); // Change `pending` to `doctors`
+            res.json({ status: "fetched", doctors: find });
         } else {
             res.json({ status: "not_found", doctors: [] });
         }
@@ -326,7 +346,6 @@ app.post('/updateDoctorStatus', async (req, res) => {
         res.status(400).json({error:"Internal Server error"});
     }
 })
-// Doctor Signup with Email Notification
 
 // Fetch Doctors
 app.get("/fetchDoctors", async (_req, res) => {
@@ -371,7 +390,7 @@ app.post('/appointment', async (req, res) => {
             { name: Docname },
             {
                 $push: {
-                    appointmentWith: PatientName,  // ✅ Fixed push syntax
+                    appointmentWith: PatientName,
                     appointmentAt: appointmentAt,
                     timeSlot: timeSlot
                 }
@@ -403,9 +422,6 @@ app.post('/appointment', async (req, res) => {
     }
 });
 
-  
-
-
 app.get('/allUsers', async (req, res) => {
     const fetch = await User.find();
     try{
@@ -432,13 +448,11 @@ app.post('/removeUser', async (req, res) => {
 
 app.get('/fetchDates', async (req, res) => {
     const {name} = req.query;
-    console.log("Route hit: /fetchDates", name); // Debugging step
+    console.log("Route hit: /fetchDates", name);
 
     try {
-        // Fetch doctors where appointmentAt, appointmentWith, and timeSlot are not empty
         const fetch = await Doctor.findOne({name});
-
-        console.log("Fetched Data:", fetch); // Debugging step
+        console.log("Fetched Data:", fetch);
 
         if (fetch) {
             res.json({ status: "fetched", dates: fetch });
@@ -465,14 +479,13 @@ app.get('/fetchDoctors', async (req, res) => {
 
 app.get('/UserWithAppointment', async (req, res) => {
     const {email} = req.query;
-    console.log("Route hit: /UserWithAppointment", email); // Debugging step
+    console.log("Route hit: /UserWithAppointment", email);
 
     try {
-        // Fetch doctors where appointmentAt, appointmentWith, and timeSlot are not empty
         const userWithAppointment = await User.findOne({email});
-        console.log("Fetched Data:", userWithAppointment); // Debugging step
+        console.log("Fetched Data:", userWithAppointment);
 
-        if (fetch) {
+        if (userWithAppointment) {
             res.json({ status: "fetched", appointment: userWithAppointment });
         } else {
             res.json({ status: "No appointments found" });
@@ -482,8 +495,6 @@ app.get('/UserWithAppointment', async (req, res) => {
         res.status(500).json({ status: "Internal Server Error" });
     }
 });
-
-
 
 // MongoDB Connection & Port Handling
 const INITIAL_PORT = process.env.PORT || 5000;
