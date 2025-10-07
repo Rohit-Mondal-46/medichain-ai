@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import SymptomForm from "../components/SymptomForm";
 import PredictionResult from "../components/PredictionResult";
 import AiLoadingSpinner from "../components/AiLoadingSpinner";
@@ -11,7 +11,6 @@ export default function SymptomChecker() {
   const [showPrediction, setShowPrediction] = useState(false);
   const [loading, setLoading] = useState(false);
   const [aiInitializing, setAiInitializing] = useState(false);
-  const navigate = useNavigate();
 
   const handlePrediction = (result) => {
     setAiInitializing(true);
