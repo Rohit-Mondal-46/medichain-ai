@@ -1,46 +1,79 @@
-import ServiceCard from "../components/ServiceCard";
+import { Link } from "react-router-dom";
+import { AiOutlineRobot } from "react-icons/ai";
+import { MdHealthAndSafety, MdOutlineMedicalServices } from "react-icons/md";
+import { FaMoneyCheckAlt } from "react-icons/fa";
 import { motion } from "framer-motion";
+import HomePage from "../pages/HomePage";
 
+// Define services with corresponding route paths and descriptions
 const services = [
-  {
-    title: "AI-Powered Diagnosis",
-    description: "Get instant AI-driven medical analysis based on your symptoms.",
-    icon: "🤖",
+  { 
+    name: "AI Doctor", 
+    description: "Get instant medical advice from AI-powered diagnostics.", 
+    icon: <AiOutlineRobot />, 
+    path: "/aidoctor" 
   },
-  {
-    title: "Secure Health Records",
-    description: "Safely store and access your health records anytime, anywhere.",
-    icon: "🔒",
+  { 
+    name: "Symptoms Checker", 
+    description: "Check your symptoms and get potential diagnoses.", 
+    icon: <MdOutlineMedicalServices />, 
+    path: "/symptom-checker" 
   },
-  {
-    title: "24/7 Virtual Consultation",
-    description: "Connect with doctors anytime for real-time health advice.",
-    icon: "💬",
+  { 
+    name: "Health Score", 
+    description: "Assess your overall health with AI-based scoring.", 
+    icon: <MdHealthAndSafety />, 
+    path: "/health-score" 
+  },
+  { 
+    name: "AI Cost Planning", 
+    description: "Estimate treatment costs based on real hospital data.", 
+    icon: <FaMoneyCheckAlt />, 
+    path: "/cost-planning" 
   },
 ];
 
 const Services = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-r from-blue-400 to-green-400 py-12 px-6">
-      <motion.h1
-        className="text-4xl font-bold text-center text-white mb-8"
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-blue-600 to-purple-700 px-6 py-10">
+      <motion.h3
+        className="text-3xl font-bold text-white text-center"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
+        transition={{ duration: 0.5, ease: "easeOut" }}
       >
         Our Services
-      </motion.h1>
+      </motion.h3>
 
-      <div className="grid sm:grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <motion.div
+        className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8"
+        initial="hidden"
+        animate="visible"
+        variants={{
+          hidden: { opacity: 0, y: 20 },
+          visible: { opacity: 1, y: 0, transition: { staggerChildren: 0.2 } },
+        }}
+      >
         {services.map((service, index) => (
-          <ServiceCard 
-            key={index} 
-            title={service.title} 
-            description={service.description} 
-            icon={service.icon} 
-          />
+          <motion.div
+            key={index}
+            className="bg-white text-gray-900 p-6 rounded-2xl shadow-lg flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 hover:shadow-2xl hover:scale-105"
+            whileHover={{ scale: 1.1, rotate: 3 }}
+            variants={{
+              hidden: { opacity: 0, y: 30 },
+              visible: { opacity: 1, y: 0 },
+            }}
+          >
+            <Link to={service.path} className="flex flex-col items-center">
+              <div className="bg-gradient-to-r from-blue-500 to-purple-600 text-white p-4 rounded-full shadow-md">
+                {service.icon}
+              </div>
+              <p className="mt-3 font-semibold text-lg">{service.name}</p>
+              <p className="text-gray-600 text-sm mt-2">{service.description}</p>
+            </Link>
+          </motion.div>
         ))}
-      </div>
+      </motion.div>
     </div>
   );
 };

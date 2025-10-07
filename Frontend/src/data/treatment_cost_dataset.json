@@ -1,0 +1,6002 @@
+[
+  {
+    "Disease": "Malaria",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 60424
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 243033
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 603838
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 581681
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 648200
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 79202
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 68882
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 40844
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 591680
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 27205
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 40489
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 102561
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 83943
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 61879
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 146278
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 64146
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 85246
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 77798
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 35426
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 150300
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 108023
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 88190
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 60776
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 314427
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 781121
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 40221
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 46302
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 598003
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 78875
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 593645
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 152210
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 37407
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 69812
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 161191
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 190328
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 66330
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 384430
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 776006
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 112290
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 20326
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 538008
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 84961
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 184309
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 454486
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 78835
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 41554
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 90939
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 28255
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 64188
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 83682
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 314847
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 77114
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 193310
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 38684
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 62786
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 81221
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 51224
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 761924
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 55750
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 86064
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 672655
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 635977
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 35781
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 24911
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 191431
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 165313
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 59271
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 191429
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 92708
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 66489
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 406985
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 534285
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 87507
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 729391
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 674336
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 305487
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 335365
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 79215
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 99616
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 96487
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 58626
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 772628
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 172595
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 507180
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 83798
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 22006
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 250833
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 326946
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 437376
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 499306
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 67097
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 45355
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 26547
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 376979
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 88044
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 157406
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 791678
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 666547
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 676220
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 76042
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 87769
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 30881
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 78384
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 39586
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 28052
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 203680
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 71130
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 57582
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 506567
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 40922
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 86949
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 66914
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 542896
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 240947
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 155570
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 40535
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 97315
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 299001
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 58049
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 39307
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 347236
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 127294
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 54253
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 49790
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 774433
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 119681
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 180650
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 34031
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 156717
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 38868
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 37242
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 797347
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 694003
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 132965
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 644128
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 639379
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 80368
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 786455
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 91920
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 359923
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 161393
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 187192
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 43574
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 53644
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 527171
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 86870
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 447885
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 125528
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 69519
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 36813
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 645579
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 21261
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 79044
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 388709
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 438217
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 74238
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 93109
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 66188
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 129594
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 512185
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 63735
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 77622
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 163561
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 464417
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 86353
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 65699
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 181361
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 156349
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 116902
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 177617
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 252133
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 63233
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 785058
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 97201
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 124002
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 581453
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 94759
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 52403
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 91911
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 99318
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 90275
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 60708
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 80369
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 48844
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 76827
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 46120
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 103458
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 398043
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 82775
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 64930
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 22195
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 60602
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 28050
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 36110
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 446302
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 43645
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 341031
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 426536
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 740000
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 167966
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 155887
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 692221
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 120438
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 159083
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 140732
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 80910
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 142450
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 147887
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 50474
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 137507
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 62954
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 234957
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 68637
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 728449
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 53164
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 97740
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 90905
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 150291
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 49315
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 82745
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 534606
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 492590
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 626889
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 160803
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 28193
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 57317
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 681492
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 108192
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 66821
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 200303
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 664310
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 20645
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 52070
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 175777
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 170828
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 74825
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 29807
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 31587
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 25610
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 77037
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 97599
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 81238
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 67701
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 118361
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 78568
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 761413
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 57031
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 31023
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 94510
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 347834
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 531276
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 402617
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 694748
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 76884
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 676366
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 603173
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 40986
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 75413
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 510573
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 101251
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 262560
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 39602
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 84509
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 517943
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 543159
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 543912
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 781290
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 462052
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 101946
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 378750
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 419247
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 88781
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 165028
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 39045
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 82187
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 95913
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 38889
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 512224
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 778841
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 32163
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 83491
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 466265
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 99351
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 57515
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 80607
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 89591
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 588200
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 541730
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 159226
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 224340
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 92778
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 24650
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 24183
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 146838
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 68216
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 138007
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 79455
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 73054
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 82806
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 20821
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 76654
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 53273
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 365142
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 404662
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 38986
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 532282
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 561593
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 69956
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 622240
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 206490
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 92004
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 90979
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 92635
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 48433
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 178566
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 265394
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 170294
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 618695
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 175652
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 89250
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 339755
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 172220
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 108277
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 85387
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 50172
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 59817
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 159172
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 23119
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 128383
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 55196
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 294466
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 78780
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 368836
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 57627
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 340982
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 29992
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 114666
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 74323
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 42341
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 370441
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 571450
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 31619
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 186763
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 139652
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 53348
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 90678
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 724753
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 264393
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 27538
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 727083
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 171201
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 57520
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 77789
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 157550
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 396024
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 91969
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 194644
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 60045
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 77351
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 228395
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 76276
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 163314
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 198526
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 35827
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 88101
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 769551
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 140632
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 23200
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 88455
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 197758
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 56452
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 92586
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 94463
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 174334
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 22669
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 723747
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 44868
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 636813
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 324611
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 252244
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 85190
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 97686
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 88980
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 621987
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 68531
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 21340
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 23915
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 92410
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 57404
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 676145
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 73176
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 451490
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 67687
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 162158
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 74829
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 88209
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 84184
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 346631
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 485242
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 359061
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 73232
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 60511
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 684597
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 53831
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 790449
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 172881
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 766602
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 527061
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 47858
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 180514
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 559081
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 45872
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 106674
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 60668
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 283808
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 95942
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 777391
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 327684
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 62882
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 95370
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 51332
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 678844
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 87960
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 99550
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 71656
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 203384
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 45721
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 66207
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 204118
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 84130
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 507517
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 90738
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 653986
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 490265
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 79513
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 59915
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 42432
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 35202
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 774494
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 31212
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 81154
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 25466
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 100200
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 132191
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 663575
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 91264
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 633269
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 783211
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 180768
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 343151
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 632625
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 182210
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 57585
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 69418
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 381435
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 294757
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 507620
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 514026
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 232060
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 68168
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 56640
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 53427
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 484807
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 72281
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 176365
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 103429
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 138725
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 156700
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 295430
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 97200
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 56931
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 166832
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 66677
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 28866
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 192264
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 785263
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 386404
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 88861
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 30501
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 75276
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 541344
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 524487
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 92403
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 91288
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 166301
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 122791
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 681775
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 67860
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 53045
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 398535
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 84651
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 37920
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 558977
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 94598
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 495186
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 78412
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 38227
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 593278
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 745559
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 606834
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 380211
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 72369
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 93355
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 454613
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 91348
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 92844
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 98062
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 127508
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 124124
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 134925
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 523594
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 716520
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 97327
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 315019
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 214870
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 41940
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 51623
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 208684
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 74315
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 649375
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 24793
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 66684
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 80567
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 54361
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 102781
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 82832
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 28940
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 195651
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 102561
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 462393
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 135067
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 159006
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 55511
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 194928
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 196940
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 775653
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 224214
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 150197
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 178648
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 92201
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 68749
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 429338
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 401766
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 99982
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 88781
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 142242
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 60526
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 126715
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 20081
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 692666
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 26336
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 137559
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 489477
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 148613
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 147411
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 454478
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 36202
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 90397
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 394193
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 546443
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 54567
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 104669
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 649961
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 180169
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 59907
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 27214
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 65219
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 43741
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 55861
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 611576
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 96916
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 487911
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 43626
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 21706
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 64581
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 32571
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 80540
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 139095
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 719023
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 148959
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 166782
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 26781
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 371137
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 35436
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 138707
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 320272
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 770453
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 767038
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 136807
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 171222
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 720303
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 80964
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 168692
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 66820
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 25191
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 194751
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 317247
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 356617
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 153255
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 408951
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 124623
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 548928
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 22162
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 569258
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 51737
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 23437
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 71832
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 761124
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 46278
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 668108
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 141873
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 291797
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 69967
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 35471
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 96978
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 79439
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 283763
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 62187
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 95863
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 26265
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 735167
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 59383
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 88044
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 571890
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 126907
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 495419
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 75852
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 54641
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 55883
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 534329
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 94720
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 89595
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 425025
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 52429
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 524293
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 39371
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 122762
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 710835
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 52676
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 510639
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 41174
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 59929
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 85264
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 30667
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 726517
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 188908
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 177632
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 433628
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 56675
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 40501
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 256303
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 637799
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 81878
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 53194
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 126283
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 44550
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 760757
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 476382
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 138132
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 97034
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 61346
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 178774
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 260238
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 518643
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 710125
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 75824
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 422272
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 197475
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 22798
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 747127
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 112549
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 92785
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 50370
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 419125
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 448298
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 36719
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 57586
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 188988
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 114209
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 611583
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 55389
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 140435
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 98982
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 38426
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 97263
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 143345
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 74956
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 68953
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 761294
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 796717
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 521728
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 35639
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 50609
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 656542
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 706125
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 217696
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 235588
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 596524
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 556463
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 58107
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 470684
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 243420
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 52895
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 86844
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 22224
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 410729
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 179028
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 197135
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 32179
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 25706
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 569754
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 67772
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 50336
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 30903
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 75764
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 54136
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 585621
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 74929
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 53645
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 354645
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 504491
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 596219
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 521372
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 55547
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 122258
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 120053
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 691734
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 56716
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 49998
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 86040
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 62988
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 52833
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 61199
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 225907
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 196306
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 91941
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 28201
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 161627
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 135884
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 39984
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 328983
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 89904
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 115865
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 36804
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 565226
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 80913
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 79226
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 316631
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 83176
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 81155
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 116338
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 94783
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 84296
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 112059
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 88075
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 159121
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 41426
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 114301
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 67844
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 276335
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 52955
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 615928
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 216029
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 45688
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 485027
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 50178
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 305014
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 332262
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 174179
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 81245
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 490202
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 486102
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 57209
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 560005
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 76603
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 381071
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 69233
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 96973
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 214535
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 131174
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 447560
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 42863
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 487632
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 92650
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 58582
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 141120
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 158290
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 90497
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 22397
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 134984
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 623204
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 69447
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 793883
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 73347
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 99436
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 407091
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 319202
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 222089
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 34347
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 90600
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 110456
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 451300
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 201588
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 74996
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 176944
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 774377
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 28978
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 572900
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 48781
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 333909
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 49755
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 136455
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 63374
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 26177
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 99196
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 116363
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 169857
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 415732
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 668465
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 57619
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 26126
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 293870
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 128712
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 82070
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 770119
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 163581
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 82483
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 751003
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 91250
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 59687
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 78216
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 23354
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 80488
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 251926
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 353265
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 54541
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 69458
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 79224
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 71170
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 103385
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 54603
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 190836
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 45475
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 164665
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 27918
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 63144
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 25780
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 443507
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 384764
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 368125
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 201212
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 72780
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 300951
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 58424
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 604178
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 61402
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 24006
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 759463
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 32644
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 609941
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 42237
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 81539
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 374036
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 77136
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 89491
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 41159
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 289818
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 375504
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 207270
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 34111
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 89647
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 28611
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 157415
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 614243
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 717637
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 236709
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 196364
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 136160
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 337459
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 54181
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 92551
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 316277
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 238578
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 97890
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 33056
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 119123
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 427147
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 35917
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 57154
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 93770
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 170033
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 172503
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 28020
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 55368
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 771149
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 53608
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 161510
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 62462
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 81953
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 386804
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Fortis Hospital",
+    "Treatment Cost": 56385
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 668769
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 405362
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 127955
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 87089
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 657280
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 352575
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 93230
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 99013
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 66733
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 96690
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 95686
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 155061
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 95349
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 36099
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 717597
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 82068
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 89159
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 33971
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 502818
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 88414
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 64070
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 199062
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 335666
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 77852
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 197850
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 743752
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 99174
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 44533
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 64936
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 188598
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 413416
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 76502
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 24511
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 24813
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 36500
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 649974
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 78981
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 628178
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 33231
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 91098
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 20269
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 590643
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 76093
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 59179
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 35892
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 34512
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 107074
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 65096
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 34309
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Visakhapatnam, Andhra Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 744771
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 91515
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Kolkata, West Bengal",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 86525
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 71688
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 199170
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 54528
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 22478
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 23857
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 196363
+  },
+  {
+    "Disease": "Arthritis",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 166633
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 562256
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Hiranandani Hospital",
+    "Treatment Cost": 228341
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 62381
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bangalore, Karnataka",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 119594
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 406744
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 650777
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 49414
+  },
+  {
+    "Disease": "Dengue",
+    "Location": "Thiruvananthapuram, Kerala",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 71574
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Ruby Hall Clinic",
+    "Treatment Cost": 96303
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 47705
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Global Hospitals",
+    "Treatment Cost": 96066
+  },
+  {
+    "Disease": "Heart Attack",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "KIMS Hospital",
+    "Treatment Cost": 489301
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Guwahati, Assam",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 72219
+  },
+  {
+    "Disease": "Diabetes",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 119174
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 128855
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 260811
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 86265
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "CMC Hospital",
+    "Treatment Cost": 85158
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Hyderabad, Telangana",
+    "Hospital Name": "Columbia Asia Hospital",
+    "Treatment Cost": 163359
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "AIIMS",
+    "Treatment Cost": 66958
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Jaipur, Rajasthan",
+    "Hospital Name": "Manipal Hospital",
+    "Treatment Cost": 662275
+  },
+  {
+    "Disease": "Migraine",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 92028
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Indore, Madhya Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 61844
+  },
+  {
+    "Disease": "Hypertension",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Sparsh Hospital",
+    "Treatment Cost": 92723
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Patna, Bihar",
+    "Hospital Name": "Sunshine Hospital",
+    "Treatment Cost": 230651
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 736064
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Delhi, Delhi",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 24263
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Dehradun, Uttarakhand",
+    "Hospital Name": "Narayana Health",
+    "Treatment Cost": 70120
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Lilavati Hospital",
+    "Treatment Cost": 215784
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Mumbai, Maharashtra",
+    "Hospital Name": "Tata Memorial Hospital",
+    "Treatment Cost": 97900
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Ahmedabad, Gujarat",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 683500
+  },
+  {
+    "Disease": "Liver Disease",
+    "Location": "Chennai, Tamil Nadu",
+    "Hospital Name": "Apollo Hospital",
+    "Treatment Cost": 567743
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 305918
+  },
+  {
+    "Disease": "Cancer",
+    "Location": "Pune, Maharashtra",
+    "Hospital Name": "Medanta Hospital",
+    "Treatment Cost": 562173
+  },
+  {
+    "Disease": "Stroke",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 332617
+  },
+  {
+    "Disease": "Epilepsy",
+    "Location": "Bhopal, Madhya Pradesh",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 93043
+  },
+  {
+    "Disease": "Pneumonia",
+    "Location": "Lucknow, Uttar Pradesh",
+    "Hospital Name": "Max Healthcare",
+    "Treatment Cost": 93419
+  },
+  {
+    "Disease": "Malaria",
+    "Location": "Ranchi, Jharkhand",
+    "Hospital Name": "Yashoda Hospital",
+    "Treatment Cost": 37249
+  },
+  {
+    "Disease": "Asthma",
+    "Location": "Chandigarh, Punjab",
+    "Hospital Name": "Care Hospital",
+    "Treatment Cost": 59882
+  },
+  {
+    "Disease": "Kidney Failure",
+    "Location": "Bhubaneswar, Odisha",
+    "Hospital Name": "Jehangir Hospital",
+    "Treatment Cost": 433721
+  }
+]
